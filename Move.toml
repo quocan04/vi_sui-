@@ -1,0 +1,12 @@
+[package]
+name = "vi_sui"
+edition = "2024"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "main" }
+
+[addresses]
+vi_sui = "0x1"   # Sử dụng 0x1 cho dev, không để 0x0 nếu bạn sẽ biên dịch module
+
+[dev-addresses]
+vi_sui = "0x1"

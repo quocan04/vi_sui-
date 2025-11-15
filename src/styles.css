@@ -1,0 +1,142 @@
+/* Reset cơ bản */
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #001f4d, #002a5f);
+    color: #e0e7ff;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    user-select: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  .form {
+    background: #003377; /* nền đậm hơn */
+    border-radius: 20px;
+    padding: 40px 45px;
+    width: 360px;
+    box-shadow: 0 15px 35px rgba(0, 42, 95, 0.7);
+    text-align: center;
+    animation: fadeInScale 0.5s ease forwards;
+  }
+  
+  h2 {
+    font-weight: 700;
+    font-size: 26px;
+    margin-bottom: 30px;
+    text-shadow: 0 2px 6px #001f4d;
+  }
+  
+  input[type="text"],
+  input[type="email"] {
+    width: 100%;
+    padding: 14px 18px;
+    margin: 14px 0;
+    border-radius: 14px;
+    border: none;
+    font-size: 16px;
+    background: #0a366b;
+    color: #c8d6ff;
+    box-shadow: inset 0 0 6px #002a5f;
+    transition: box-shadow 0.3s ease, background 0.3s ease;
+  }
+  
+  input[type="text"]::placeholder,
+  input[type="email"]::placeholder {
+    color: #7a8ebc;
+    font-style: italic;
+  }
+  
+  input[type="text"]:focus,
+  input[type="email"]:focus {
+    outline: none;
+    background: #123a8b;
+    box-shadow: 0 0 12px #2996f6;
+    color: #e0f0ff;
+  }
+  
+  /* Label checkbox */
+  label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 22px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #a0b8ff;
+    user-select: none;
+    transition: color 0.3s ease;
+  }
+  
+  label:hover {
+    color: #d2e3ff;
+  }
+  
+  input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #2996f6;
+    transition: box-shadow 0.3s ease;
+  }
+  
+  input[type="checkbox"]:focus {
+    outline-offset: 3px;
+    outline: 2px solid #2996f6;
+    box-shadow: 0 0 8px #2996f6;
+  }
+  
+  /* Nút */
+  button.btn {
+    margin-top: 30px;
+    padding: 15px 38px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 18px;
+    border: none;
+    background: linear-gradient(135deg, #2996f6, #004eaf);
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 7px 20px rgba(41, 150, 246, 0.7);
+    transition: background 0.4s ease, transform 0.2s ease, box-shadow 0.4s ease;
+    user-select: none;
+  }
+  
+  button.btn:hover:not(:disabled) {
+    background: linear-gradient(135deg, #004eaf, #2996f6);
+    box-shadow: 0 10px 30px rgba(41, 150, 246, 0.9);
+    transform: translateY(-4px);
+  }
+  
+  button.btn:active:not(:disabled) {
+    transform: translateY(-1px);
+  }
+  
+  button.btn:disabled {
+    background: #0b2340;
+    color: #516a95;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+  
+  /* Animation nhẹ cho form */
+  @keyframes fadeInScale {
+    0% {
+      opacity: 0;
+      transform: scale(0.85);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
